@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+.main {
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: linear-gradient(to right, #dc742e, #da5c09);
+  box-shadow: 0 2px 4px #0000001a;
+  padding: 0;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  padding: 1rem 2rem;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  white-space: nowrap;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+}
+
+.company-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: nowrap;
+}
+
+.btn {
+  padding: 0.4rem 1.6rem;
+  font-size: 0.8rem;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #fff;
+  background-color: transparent;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background-color: #fff;
+  color: #e46714;
+  border-color: #f97116;
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .company-title {
+    font-size: 1.1rem;
+    display: block;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .company-title {
+    display: none;
+  }
+
+  .btn {
+    font-size: 0.75rem;
+    padding: 0.35rem 1.2rem;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .company-title {
+    display: none;
+  }
+
+  .header {
+    padding: 1rem;
+  }
+
+  .btn {
+    font-size: 0.7rem;
+    padding: 0.3rem 1rem;
+  }
+}
+
+@media (min-width: 400px) and (max-width: 575.98px) {
+  .company-title {
+    display: none;
+  }
+
+  .header {
+    padding: 0.75rem 1rem;
+  }
+
+  .btn {
+    font-size: 0.65rem;
+    padding: 0.25rem 0.8rem;
+  }
+
+  .logo {
+    height: 35px;
+  }
+}
+
+@media (max-width: 399.98px) {
+  .company-title {
+    display: none;
+  }
+
+  .header {
+    padding: 0.5rem 0.8rem;
+  }
+
+  .btn {
+    font-size: 0.6rem;
+    padding: 0.2rem 0.6rem;
+  }
+
+  .logo {
+    height: 30px;
+  }
+
+  .auth-buttons {
+    gap: 0.4rem;
+  }
+}
+
+@media (min-width: 300px) and (max-width: 399.98px) {
+  .company-title {
+    display: none;
+  }
+
+  .header {
+    padding: 0.4rem 0.6rem;
+  }
+
+  .btn {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+  }
+
+  .logo {
+    height: 28px;
+  }
+
+  .auth-buttons {
+    gap: 0.3rem;
+  }
+}

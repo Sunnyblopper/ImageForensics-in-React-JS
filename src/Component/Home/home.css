@@ -1,0 +1,596 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.card-content {
+    flex: 1 1 0;
+    padding: 2rem 2.5rem 6rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.main-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.left-column {
+    width: 32%;
+    min-width: 320px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.right-column {
+    flex: 1;
+    width: 100%;
+}
+
+.upload-area {
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Upload box styling */
+.upload-box {
+    width: 100%;
+    min-height: 180px;
+    border: 2px dashed #f39c12;
+    border-radius: 1rem;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px #f39c120f;
+    position: relative;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Material icons */
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-style: normal;
+    font-weight: normal;
+    font-size: 24px;
+    line-height: 1;
+    display: inline-block;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+}
+
+.upload-box-inner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Text colors */
+.text-gray-600 {
+    color: #4b5563;
+}
+
+.text-mashreq-orange {
+    color: #f39c12;
+}
+
+.mt-2 {
+    margin-top: 0.5rem;
+}
+
+.font-medium {
+    font-weight: 500;
+}
+
+/* Buttons */
+.btn-primary {
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    color: #fff;
+    font-size: 13px;
+    background-color: #f39c12;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #d68910;
+}
+
+/* Results card */
+.results-card {
+    padding: 0.8rem;
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 4px 16px #00000012;
+    border: 1px solid #f3f4f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Added from new */
+}
+
+/* Font sizes */
+.text-xl {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.bg-green-50 {
+    background-color: #2ecc711a;
+    border-left: 4px solid #2ECC71;
+}
+
+.bg-yellow-50 {
+    background-color: #f39c121a;
+    border-left: 4px solid #F39C12;
+}
+
+.bg-red-50 {
+    background-color: #e74c3c1a;
+    border-left: 4px solid #E74C3C;
+}
+
+.text-green-800 {
+    color: #27ae60;
+}
+
+.text-yellow-800 {
+    color: #f39c12;
+}
+
+.text-red-800 {
+    color: #c0392b;
+}
+
+.font-bold {
+    font-weight: bold;
+}
+
+.analysis-text-active {
+    color: #f39c12;
+    font-size: 1.2rem;
+}
+
+.results-section .summary-banner {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.items-center {
+    display: flex;
+    align-items: center;
+}
+
+.results-section .summary-banner .banner-icon {
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.summary-banner .material-symbols-outlined {
+    color: #2ecc71;
+    font-size: 24px;
+}
+
+.gap-2 {
+    gap: .5rem;
+}
+
+.prob-slider {
+    width: 160px;
+    accent-color: #f39c12;
+    height: 4px;
+    margin: 0 .5rem;
+}
+
+.text-mashreq-oranges {
+    color: #f39c12;
+    font-weight: 700;
+}
+
+.banner-text {
+    font-size: 13px;
+    color: black;
+    flex: 1;
+    font-weight: 700;
+}
+
+/* Summary banner variations */
+/* .results-section .low-risk {
+    color: #2ecc71;
+    font-weight: 700;
+} */
+
+.results-section .indicator-value {
+    font-weight: 500;
+    color: #f39c12;
+}
+
+/* Result sections */
+.result-section {
+    padding: 10px;
+    margin-bottom: 12px;
+    align-items: center;
+    border-left: 3px solid #F39C12;
+    background-color: #fefefe;
+}
+
+.result-section-critical {
+    padding: 10px;
+    margin-bottom: 12px;
+    align-items: center;
+    border-left: 3px solid #e74c3c;
+    background-color: #fefefe;
+}
+
+/* Section headers */
+.section-header {
+    font-weight: 600;
+    font-size: 19px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.low-risk {
+    color: #2ecc71;
+    font-weight: 700;
+}
+
+.high-risk {
+    color: #b91c1c;
+    /* Added from new code */
+    font-weight: 700;
+}
+
+/* Probability slider */
+
+/* Tab bar */
+.tab-bar-container {
+    display: flex;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    outline: none;
+    padding: .75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #4b5563;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: color .2s, border-color .2s, background .2s;
+}
+
+.tab-btn:hover {
+    color: #F39C12;
+}
+
+.tab-btn.active {
+    color: #f39c12;
+    border-bottom: 2.5px solid #f39c12;
+    background: #fef5e7;
+}
+
+
+
+/* Analysis images */
+
+.original-flex {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+}
+
+/* Zoom controls */
+/* Your existing zoom controls CSS */
+.fixed-zoom-controls {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 1rem;
+}
+
+.zoom-controls {
+    background: #fff;
+    padding: 1rem;
+    border-radius: .75rem;
+    box-shadow: 0 4px 12px #00000026;
+    border: 1px solid #e5e7eb;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    background-color: #fffffff2;
+}
+
+.zoom-label {
+    font-size: 0.875rem;
+    color: #6b7280;
+    font-weight: 500;
+    margin-right: 1rem;
+    user-select: none;
+}
+
+/* Zoom layout */
+.zoom {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.zoom-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #f39c12;
+    background: #fff;
+    color: #f39c12;
+    font-size: 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(243, 156, 18, 0.1);
+    transition: background-color 0.2s ease;
+    user-select: none;
+}
+
+.zoom-btn:hover {
+    background-color: #fef5e7;
+}
+
+.zoom-level {
+    min-width: 80px;
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #f39c12;
+    padding: 0 1rem;
+}
+
+/* Zoom lens styles */
+.zoom-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.zoom-image {
+    width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+.img-lens {
+    position: absolute;
+    border: 3px solid #c0b6a7;
+    width: 150px;
+    height: 150px;
+    visibility: hidden;
+    cursor: none;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #c0b6a7;
+    z-index: 10;
+}
+
+.card-content .loader-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.8);
+    /* Semi-transparent background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.card-content .loader-box {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    min-width: 220px;
+}
+
+.card-content .loader {
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #F39C12;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* 1. max-width: 1024px - Large tablets / small desktops */
+@media (max-width: 1024px) {
+    .main-layout {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .tab-btn {
+        padding: 0.75rem 1.25rem;
+    }
+
+    .index-1 {
+        order: 1;
+    }
+
+    .index-2 {
+        order: 2;
+    }
+
+    .index-3 {
+        order: 3;
+    }
+
+    .index-4 {
+        order: 4;
+    }
+}
+
+/* 2. max-width: 900px - Tablets landscape */
+@media (max-width: 900px) {
+    .card-content {
+        padding: 1.5rem;
+    }
+
+    .upload-box {
+        min-height: 160px;
+    }
+
+    .results-card h2 {
+        font-size: 1.2rem;
+    }
+
+    .zoom-controls {
+        padding: 0.75rem;
+    }
+
+
+}
+
+/* 3. max-width: 768px - Tablets portrait */
+@media (max-width: 768px) {
+    .tab-btn {
+        font-size: 0.95rem;
+        padding: 0.5rem 1rem;
+    }
+
+    .zoom-btn {
+        width: 36px;
+        height: 36px;
+    }
+
+    .zoom-level {
+        font-size: 1.1rem;
+    }
+
+    .tab-bar-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .tab-btn {
+        width: 100%;
+        text-align: left;
+        border-bottom: 1px solid #e5e7eb;
+        border-left: 4px solid transparent;
+        border-right: none;
+        border-top: none;
+    }
+
+    .tab-btn.active {
+        border-left: 4px solid #f39c12;
+        border-bottom: none;
+        background: #fef5e7;
+    }
+
+    .index-1 {
+        order: 1 !important;
+    }
+
+    .index-2 {
+        order: 2 !important;
+    }
+
+    .index-3 {
+        order: 4 !important;
+    }
+
+    /* image viewer comes after results */
+    .index-4 {
+        order: 3 !important;
+    }
+
+    /* results come before viewer */
+}
+
+/* 4. max-width: 600px - Small tablets and large phones */
+@media (max-width: 600px) {
+    .section-header {
+        font-size: 1rem;
+    }
+
+    .results-card {
+        padding: 0.75rem;
+    }
+
+    .upload-box-inner span {
+        font-size: 28px !important;
+    }
+
+    .zoom-controls {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+}
+
+/* 5. max-width: 480px - Phones and small screens (min ~300px) */
+@media (max-width: 480px) {
+    .tab-btn {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.6rem;
+    }
+
+    .zoom-label {
+        font-size: 0.75rem;
+    }
+
+    .zoom-level {
+        font-size: 1rem;
+        min-width: 60px;
+    }
+
+    .card-content {
+        padding: 1rem 0.75rem 2rem;
+    }
+}
